@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>苏莞婷 · 品牌与内容营销</title>
+<meta name="description" content="苏莞婷（Sherry Su）个人主页 — 香港大学市场营销硕士在读，专注品牌 IP、内容传播与整合营销。">
+<style>
+  :root{
+    --bg:#faf8f5; --ink:#191614; --sub:#6f6a63; --line:#e6e1da;
+    --card:#ffffff; --accent:#e4573d; --accent-soft:#fbeee9;
+    --teal:#2f6f6a; --teal-soft:#e9f2f0; --amber:#b07a2a; --amber-soft:#f7efe0;
+    --plum:#6a4a6e; --plum-soft:#f1ebf2;
+    --radius:14px;
+    --serif:"Songti SC","STSong","Noto Serif SC",Georgia,serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",Helvetica,Arial,sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.7;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:960px;margin:0 auto;padding:0 24px}
+
+  nav{position:sticky;top:0;z-index:10;background:rgba(250,248,245,.92);backdrop-filter:blur(8px);border-bottom:.5px solid var(--line)}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+  .nav-name{font-family:var(--serif);font-size:17px;letter-spacing:.04em}
+  .nav-right{display:flex;align-items:center;gap:22px}
+  .nav-links{display:flex;gap:24px;font-size:13px;color:var(--sub)}
+  .nav-links a:hover{color:var(--ink)}
+  .lang-btn{font-family:var(--sans);font-size:12px;letter-spacing:.08em;border:.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:5px 14px;cursor:pointer;transition:all .15s}
+  .lang-btn:hover{border-color:var(--ink)}
+  @media(max-width:640px){.nav-links{display:none}}
+
+  header{padding:88px 0 56px}
+  .eyebrow{font-size:12px;letter-spacing:.22em;color:var(--accent);margin-bottom:18px}
+  h1{font-family:var(--serif);font-size:clamp(36px,6.4vw,58px);font-weight:600;line-height:1.22;letter-spacing:.01em}
+  .hero-sub{font-size:clamp(15px,2.2vw,18px);color:var(--sub);margin-top:22px;max-width:660px}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+  .chip{font-size:12.5px;border:.5px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px;color:var(--sub)}
+
+  .metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:44px}
+  @media(max-width:720px){.metrics{grid-template-columns:repeat(2,1fr)}}
+  .metric{background:var(--card);border:.5px solid var(--line);border-radius:var(--radius);padding:22px 20px}
+  .metric .n{font-family:var(--serif);font-size:32px;font-weight:600;line-height:1.1}
+  .metric .n span{font-size:17px;margin-left:2px}
+  .metric .l{font-size:12.5px;color:var(--sub);margin-top:8px}
+
+  section{padding:64px 0 8px}
+  .sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:30px}
+  .sec-num{font-family:var(--serif);font-size:14px;color:var(--accent)}
+  h2{font-family:var(--serif);font-size:26px;font-weight:600;letter-spacing:.02em}
+  .sec-hint{font-size:13px;color:var(--sub);margin-left:auto}
+  @media(max-width:640px){.sec-hint{display:none}}
+
+  .cases{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  @media(max-width:720px){.cases{grid-template-columns:1fr}}
+  .case{background:var(--card);border:.5px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .18s ease}
+  .case:hover{transform:translateY(-3px)}
+  .cover{height:158px;position:relative;overflow:hidden}
+  .cover img{width:100%;height:100%;object-fit:cover;display:block}
+  .cover .tag{position:absolute;left:14px;bottom:12px;background:rgba(0,0,0,.55);color:#fff;font-size:10.5px;letter-spacing:.14em;padding:4px 10px;border-radius:6px}
+  .case-body{padding:20px 22px 22px}
+  .case-org{font-size:12.5px;color:var(--sub);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+  .case-title{font-family:var(--serif);font-size:19px;font-weight:600;margin-top:6px;line-height:1.4}
+  .case-desc{font-size:13.5px;color:var(--sub);margin-top:10px}
+  .case-stats{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+  .stat{background:var(--accent-soft);color:var(--accent);font-size:12px;border-radius:8px;padding:4px 10px;font-weight:500}
+  .stat.t{background:var(--teal-soft);color:var(--teal)}
+  .stat.a{background:var(--amber-soft);color:var(--amber)}
+  .stat.p{background:var(--plum-soft);color:var(--plum)}
+
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:720px){.grid2{grid-template-columns:1fr}}
+  .panel{background:var(--card);border:.5px solid var(--line);border-radius:var(--radius);padding:24px 26px}
+  .panel h3{font-family:var(--serif);font-size:16px;font-weight:600;margin-bottom:14px}
+  .panel-item{margin-bottom:16px}
+  .panel-item:last-child{margin-bottom:0}
+  .panel-item .t{font-weight:600;font-size:14px}
+  .panel-item .d{font-size:13px;color:var(--sub);margin-top:3px}
+
+  .timeline{border-left:.5px solid var(--line);margin-left:6px;padding-left:26px}
+  .tl-item{position:relative;padding-bottom:26px}
+  .tl-item:last-child{padding-bottom:0}
+  .tl-item::before{content:"";position:absolute;left:-30px;top:7px;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+  .tl-item.dim::before{background:var(--line)}
+  .tl-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+  .tl-org{font-weight:600;font-size:15px}
+  .tl-date{font-size:12.5px;color:var(--sub)}
+  .tl-role{font-size:13.5px;color:var(--sub);margin-top:2px}
+  .tl-desc{font-size:13.5px;margin-top:8px;color:#3d3a36}
+
+  .edu-school{font-weight:600;font-size:14.5px}
+  .edu-detail{font-size:13px;color:var(--sub);margin-top:2px}
+  .edu-badge{display:inline-block;font-size:11.5px;color:var(--teal);background:var(--teal-soft);border-radius:6px;padding:2px 8px;margin-top:6px}
+
+  .about-quote{font-family:var(--serif);font-size:17px;line-height:1.7;border-left:2px solid var(--accent);padding-left:16px;color:#3d3a36}
+  .link-btn{display:inline-flex;align-items:center;gap:6px;margin-top:14px;border:.5px solid var(--line);background:var(--card);border-radius:999px;padding:8px 18px;font-size:13px;transition:all .15s}
+  .link-btn:hover{border-color:var(--ink)}
+  .link-btn .arrow{color:var(--accent)}
+
+  footer{margin-top:80px;border-top:.5px solid var(--line);padding:48px 0 60px;text-align:center}
+  .foot-title{font-family:var(--serif);font-size:24px;font-weight:600;line-height:1.5;max-width:560px;margin:0 auto}
+  .foot-sub{font-size:13.5px;color:var(--sub);margin-top:12px}
+  .contact{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:24px}
+  .btn{border:.5px solid var(--line);background:var(--card);border-radius:999px;padding:9px 20px;font-size:13.5px;transition:all .15s}
+  .btn:hover{border-color:var(--ink)}
+  .btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .copy{margin-top:34px;font-size:12px;color:var(--sub)}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="nav-name">苏莞婷 · Sherry Su</div>
+    <div class="nav-right">
+      <div class="nav-links">
+        <a href="#cases" data-zh="案例" data-en="Work">案例</a>
+        <a href="#experience" data-zh="经历" data-en="Experience">经历</a>
+        <a href="#education" data-zh="教育" data-en="Education">教育</a>
+        <a href="#about" data-zh="关于" data-en="About">关于</a>
+        <a href="#contact" data-zh="联系" data-en="Contact">联系</a>
+      </div>
+      <button class="lang-btn" id="langBtn" aria-label="Switch language">EN</button>
+    </div>
+  </div>
+</nav>
+
+<header class="wrap">
+  <div class="eyebrow">BRAND · CONTENT · INTEGRATED MARKETING</div>
+  <h1 data-zh="我擅长把模糊的想法，<br>变成能被看见、被理解、被参与的内容。" data-en="I turn fuzzy ideas into content<br>that gets seen, understood, and joined.">我擅长把模糊的想法，<br>变成能被看见、被理解、被参与的内容。</h1>
+  <p class="hero-sub" data-zh="香港大学商学院市场营销硕士在读，中央民族大学广告学学士。先后于小红书、奥美、百度健康、快手实习，从用户洞察与内容传播出发，逐步拓展到品牌策略与整合营销。" data-en="Master's student in Marketing at HKU Business School, with a B.A. in Advertising from Minzu University of China. I've interned at Xiaohongshu, Ogilvy, Baidu Health, and Kuaishou — growing from user insight and content communication into brand strategy and integrated marketing.">香港大学商学院市场营销硕士在读，中央民族大学广告学学士。先后于小红书、奥美、百度健康、快手实习，从用户洞察与内容传播出发，逐步拓展到品牌策略与整合营销。</p>
+  <div class="hero-meta">
+    <span class="chip" data-zh="香港大学 · 市场营销硕士" data-en="HKU · MSc Marketing">香港大学 · 市场营销硕士</span>
+    <span class="chip" data-zh="中央民族大学 · 广告学 GPA 4.17" data-en="MUC · Advertising · GPA 4.17">中央民族大学 · 广告学 GPA 4.17</span>
+    <span class="chip" data-zh="北京 / 香港" data-en="Beijing / Hong Kong, China">北京 / 香港</span>
+  </div>
+
+  <div class="metrics">
+    <div class="metric"><div class="n" data-zh="8.5<span>亿+</span>" data-en="850<span>M+</span>">8.5<span>亿+</span></div><div class="l" data-zh="品牌 IP 项目全网曝光" data-en="Total reach of a brand IP campaign">品牌 IP 项目全网曝光</div></div>
+    <div class="metric"><div class="n">13.5<span>%</span></div><div class="l" data-zh="开屏 CTR · 全站年度第一" data-en="Splash CTR · #1 site-wide that year">开屏 CTR · 全站年度第一</div></div>
+    <div class="metric"><div class="n">120<span>+</span></div><div class="l" data-zh="达人合作及二创视频" data-en="Creator collab &amp; remix videos">达人合作及二创视频</div></div>
+    <div class="metric"><div class="n">100<span>+</span></div><div class="l" data-zh="KOL/KOC 筛选与共创" data-en="KOLs &amp; KOCs sourced and co-created">KOL/KOC 筛选与共创</div></div>
+  </div>
+</header>
+
+<section id="cases" class="wrap">
+  <div class="sec-head">
+    <span class="sec-num">01</span>
+    <h2 data-zh="代表案例" data-en="Selected work">代表案例</h2>
+    <span class="sec-hint" data-zh="四段实习，四个可以独立成篇的项目" data-en="Four internships, four standalone stories">四段实习，四个可以独立成篇的项目</span>
+  </div>
+
+  <div class="cases">
+    <div class="case">
+      <div class="cover"><img src="images/kuaishou.png" alt="快手「这里的人」品牌 IP 主视觉" loading="lazy"><span class="tag">KUAISHOU · BRAND IP</span></div>
+      <div class="case-body">
+        <div class="case-org"><span data-zh="快手 · 平台市场部 · 品宣策划" data-en="Kuaishou · Platform Marketing · Brand Planning">快手 · 平台市场部 · 品宣策划</span><span>2026.03 — 06</span></div>
+        <div class="case-title" data-zh="品牌 IP「这里的人」从 0 到 1" data-en="Brand IP 'People Here', from zero to one">品牌 IP「这里的人」从 0 到 1</div>
+        <p class="case-desc" data-zh="继「500个家乡」之后的全新品宣 IP，以豫剧、龙舟、杂技为样本记录地域人群，龚琳娜、杨威、冬泳怪鸽担任主讲。我负责城市选题提案、主讲人匹配与三期正片传播策划，搭建「正片→切片→话题→达人→热点→直播→实时切片」的完整传播链路，并参与龚琳娜直播流程设计与戏曲主播连麦。" data-en="A new brand IP following '500 Hometowns', profiling regional communities through Henan opera, dragon boating, and acrobatics, hosted by Gong Linna, Yang Wei, and Dongyong Guaige. I led city topic proposals, host matching, and communications for three feature episodes — building a full distribution chain from feature film to highlight cuts, hashtags, creators, trending spots, and livestreams — and co-designed Gong Linna's livestream with opera creators.">继「500个家乡」之后的全新品宣 IP，以豫剧、龙舟、杂技为样本记录地域人群，龚琳娜、杨威、冬泳怪鸽担任主讲。我负责城市选题提案、主讲人匹配与三期正片传播策划，搭建「正片→切片→话题→达人→热点→直播→实时切片」的完整传播链路，并参与龚琳娜直播流程设计与戏曲主播连麦。</p>
+        <div class="case-stats">
+          <span class="stat" data-zh="全网曝光 8.5亿+" data-en="850M+ total reach">全网曝光 8.5亿+</span>
+          <span class="stat t" data-zh="主话题站内榜 TOP1 · 在榜 30h+" data-en="#1 on-site trending · 30h+">主话题站内榜 TOP1 · 在榜 30h+</span>
+          <span class="stat a" data-zh="直播切片曝光 1000w+" data-en="10M+ livestream clip views">直播切片曝光 1000w+</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="case">
+      <div class="cover"><img src="images/baidu.png" alt="百度健康致敬医者大会圆桌论坛现场" loading="lazy"><span class="tag">BAIDU HEALTH · AI PRODUCT</span></div>
+      <div class="case-body">
+        <div class="case-org"><span data-zh="百度健康 · 整合营销" data-en="Baidu Health · Integrated Marketing">百度健康 · 整合营销</span><span>2025.09 — 12</span></div>
+        <div class="case-title" data-zh="AI 健康管家「度大白」上市与「致敬医者大会」" data-en="'Du Dabai' AI health manager launch &amp; Tribute to Doctors Summit">AI 健康管家「度大白」上市与「致敬医者大会」</div>
+        <p class="case-desc" data-zh="完成 TVC 完整脚本与 KV 创意，把「多轮问答」这类产品术语转译成用户能感知的生活场景；策划「度咖啡×度大白」线下快闪，3 天 1500+ 人参与、产出 500+ 条小红书 UGC；参与年度行业大会全案执行，以「医生 × 专业 × AI」叙事建立 B 端认知。" data-en="Wrote the full TVC script and KV concepts, translating product jargon like 'multi-turn Q&amp;A' into everyday user scenarios; designed the Du Coffee × Du Dabai pop-up that drew 1,500+ attendees and 500+ Xiaohongshu UGC posts in 3 days; helped execute the annual industry summit, building B2B awareness through a 'doctors × expertise × AI' narrative.">完成 TVC 完整脚本与 KV 创意，把「多轮问答」这类产品术语转译成用户能感知的生活场景；策划「度咖啡×度大白」线下快闪，3 天 1500+ 人参与、产出 500+ 条小红书 UGC；参与年度行业大会全案执行，以「医生 × 专业 × AI」叙事建立 B 端认知。</p>
+        <div class="case-stats">
+          <span class="stat" data-zh="200+ 三甲医院医生出席" data-en="200+ top-hospital doctors attended">200+ 三甲医院医生出席</span>
+          <span class="stat p" data-zh="100+ 党央媒 / 科技 / 财经报道" data-en="100+ media reports">100+ 党央媒 / 科技 / 财经报道</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="case">
+      <div class="cover" style="background:#a4543e;display:flex;align-items:flex-end;padding:16px 20px;"><span class="tag" style="position:static;background:rgba(0,0,0,.35);">XIAOHONGSHU · CAMPAIGN</span></div>
+      <div class="case-body">
+        <div class="case-org"><span data-zh="小红书 · 公关部 · 公关策划" data-en="Xiaohongshu · PR · Communications Planning">小红书 · 公关部 · 公关策划</span><span>2024.06 — 09</span></div>
+        <div class="case-title" data-zh="「身边写作大赛」与「出门在外互助父母计划」" data-en="'Writing Beside Us' contest &amp; 'Look After My Parents' initiative">「身边写作大赛」与「出门在外互助父母计划」</div>
+        <p class="case-desc" data-zh="建立 100 个真实故事样本库反推大赛方向与参与门槛，私信 100+ 用户、成功建联 50+ 并推动共创，其中 2 位建联作者获奖；在「互助父母」中负责达人筛选与方向共创（单篇笔记 10w+ 赞），并完成热门笔记当事人前采与媒体资料包；主笔《小红书 2024 青年城市文化创造趋势报告》，被界面新闻、泉州晚报等媒体引用。" data-en="Built a library of 100 real user stories to shape the contest's direction, DMed 100+ users, onboarded 50+ co-creators — two of whom went on to win awards; for the parents initiative, sourced creators and co-developed angles (one post reached 100k+ likes) and prepared interviews with featured users plus media kits; lead writer of the Xiaohongshu 2024 Youth Urban Culture Trends Report, cited by Jiemian News and other outlets.">建立 100 个真实故事样本库反推大赛方向与参与门槛，私信 100+ 用户、成功建联 50+ 并推动共创，其中 2 位建联作者获奖；在「互助父母」中负责达人筛选与方向共创（单篇笔记 10w+ 赞），并完成热门笔记当事人前采与媒体资料包；主笔《小红书 2024 青年城市文化创造趋势报告》，被界面新闻、泉州晚报等媒体引用。</p>
+        <div class="case-stats">
+          <span class="stat" data-zh="开屏 CTR 13.5% · 年度第一" data-en="Splash CTR 13.5% · #1 of the year">开屏 CTR 13.5% · 年度第一</span>
+          <span class="stat t" data-zh="单篇笔记最高赞 12.1w" data-en="Top post: 121k likes">单篇笔记最高赞 12.1w</span>
+          <span class="stat a" data-zh="互助话题累计阅读 1亿+" data-en="100M+ topic views">互助话题累计阅读 1亿+</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="case">
+      <div class="cover"><img src="images/ogilvy.png" alt="足球赛事现场观众席" loading="lazy"><span class="tag">OGILVY · STRATEGY</span></div>
+      <div class="case-body">
+        <div class="case-org"><span data-zh="奥美 Ogilvy · 快消组 · 市场策略" data-en="Ogilvy · FMCG · Market Strategy">奥美 Ogilvy · 快消组 · 市场策略</span><span>2025.04 — 07</span></div>
+        <div class="case-title" data-zh="雪花啤酒 × 江苏苏超赞助策略" data-en="Snow Beer × Jiangsu city football league sponsorship">雪花啤酒 × 江苏苏超赞助策略</div>
+        <p class="case-desc" data-zh="先建立「足球营销地图」（赛事生态→可赞助对象→品牌案例→区域机会），再以苏超的地域性、参与性与话题引爆力，匹配雪花「草根、敢拼、真实热烈」的品牌精神，参与客户提案并推动赛事官方赞助落地；主导 6 大竞品月度监测与白酒消费者线下调研。" data-en="Built a 'football marketing map' — league ecosystem, sponsorable assets, brand cases, regional opportunities — then matched the league's local identity and mass participation with Snow Beer's grassroots, hard-playing spirit; contributed to the client pitch that secured official sponsorship. Led monthly tracking of 6 competitors and offline baijiu consumer research.">先建立「足球营销地图」（赛事生态→可赞助对象→品牌案例→区域机会），再以苏超的地域性、参与性与话题引爆力，匹配雪花「草根、敢拼、真实热烈」的品牌精神，参与客户提案并推动赛事官方赞助落地；主导 6 大竞品月度监测与白酒消费者线下调研。</p>
+        <div class="case-stats">
+          <span class="stat" data-zh="赛事官方赞助落地" data-en="Official sponsorship secured">赛事官方赞助落地</span>
+          <span class="stat p" data-zh="6 大竞品动态监测" data-en="6 competitors tracked monthly">6 大竞品动态监测</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="wrap">
+  <div class="sec-head">
+    <span class="sec-num">02</span>
+    <h2 data-zh="经历" data-en="Experience">经历</h2>
+  </div>
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-top"><span class="tl-org" data-zh="中央民族大学 文体部 · 部长" data-en="Minzu University of China · Head of Arts &amp; Sports Department">中央民族大学 文体部 · 部长</span><span class="tl-date">2023.01 — 2024.09</span></div>
+      <div class="tl-role" data-zh="校园活动策划与项目统筹" data-en="Campus event planning &amp; project management">校园活动策划与项目统筹</div>
+      <div class="tl-desc" data-zh="负责校园歌手大赛、一二九歌会、草坪音乐节、校运动会等 10+ 场大型活动策划执行，覆盖策划、审批、资源、协同、执行、复盘完整链路；带领 20+ 工作人员，单场覆盖 2000+ 师生；对接多方资源承接《中国乒乓》等 4+ 场电影路演。" data-en="Planned and executed 10+ large-scale campus events — singing contests, choir festivals, lawn music festivals, sports meets — covering the full chain from proposal, approval, and resourcing to on-site execution and review. Led a team of 20+, with 2,000+ attendees per event; coordinated campus resources for 4+ movie roadshows including 'Ping-Pong of China'.">负责校园歌手大赛、一二九歌会、草坪音乐节、校运动会等 10+ 场大型活动策划执行，覆盖策划、审批、资源、协同、执行、复盘完整链路；带领 20+ 工作人员，单场覆盖 2000+ 师生；对接多方资源承接《中国乒乓》等 4+ 场电影路演。</div>
+    </div>
+    <div class="tl-item dim">
+      <div class="tl-top"><span class="tl-org" data-zh="罕见病患者社交媒体可见性与不可见性研究 · 研究助理" data-en="Research on rare-disease patients' (in)visibility on social media · Research Assistant">罕见病患者社交媒体可见性与不可见性研究 · 研究助理</span><span class="tl-date">2025.03 — 06</span></div>
+      <div class="tl-role" data-zh="用户访谈与质性分析" data-en="User interviews &amp; qualitative analysis">用户访谈与质性分析</div>
+      <div class="tl-desc" data-zh="招募 50+ 名罕见病患者并独立开展 40–60 分钟深度访谈；围绕疾病表达、病友互动、信息获取及隐私风险等主题完成编码分析，形成研究分析报告。" data-en="Recruited 50+ rare-disease patients and independently conducted 40–60 minute in-depth interviews; coded the transcripts around illness expression, peer interaction, information access, and privacy risk, producing a research report.">招募 50+ 名罕见病患者并独立开展 40–60 分钟深度访谈；围绕疾病表达、病友互动、信息获取及隐私风险等主题完成编码分析，形成研究分析报告。</div>
+    </div>
+  </div>
+</section>
+
+<section id="practice" class="wrap">
+  <div class="sec-head">
+    <span class="sec-num">03</span>
+    <h2 data-zh="更多实践" data-en="More practice">更多实践</h2>
+  </div>
+  <div class="grid2">
+    <div class="panel">
+      <h3 data-zh="研究与写作" data-en="Research &amp; writing">研究与写作</h3>
+      <div class="panel-item">
+        <div class="t" data-zh="《小红书 2024 青年城市文化创造趋势报告》主笔" data-en="Lead writer — Xiaohongshu 2024 Youth Urban Culture Trends Report">《小红书 2024 青年城市文化创造趋势报告》主笔</div>
+        <div class="d" data-zh="从平台数据与内容观察提炼四个趋势方向，用于「马路生活节」媒体传播，被界面新闻、泉州晚报等引用。" data-en="Distilled four trend directions from platform data and content observation for the Street Life Festival's media outreach; cited by Jiemian News and Quanzhou Evening News.">从平台数据与内容观察提炼四个趋势方向，用于「马路生活节」媒体传播，被界面新闻、泉州晚报等引用。</div>
+      </div>
+      <div class="panel-item">
+        <div class="t" data-zh="百度健康 · 年度品牌日历与流感季数据分析" data-en="Baidu Health — annual brand calendar &amp; flu-season search analysis">百度健康 · 年度品牌日历与流感季数据分析</div>
+        <div class="d" data-zh="独立推进品牌日历从创意、文案到供应商落地；把流感季用户搜索趋势转化为营销传播洞察。" data-en="Independently drove the brand calendar from concept and copy to vendor delivery; turned flu-season search trends into marketing insights.">独立推进品牌日历从创意、文案到供应商落地；把流感季用户搜索趋势转化为营销传播洞察。</div>
+      </div>
+    </div>
+    <div class="panel">
+      <h3 data-zh="策划与提案" data-en="Strategy &amp; pitch work">策划与提案</h3>
+      <div class="panel-item">
+        <div class="t" data-zh="泡泡玛特节点营销策划" data-en="Pop Mart seasonal marketing plan">泡泡玛特节点营销策划</div>
+        <div class="d" data-zh="在校期间完成的完整节点营销方案。" data-en="A complete seasonal campaign plan developed at university.">在校期间完成的完整节点营销方案。</div>
+      </div>
+      <div class="panel-item">
+        <div class="t" data-zh="南京国际文旅推广策划 · 功能饮料调研报告" data-en="Nanjing cultural tourism campaign · energy drink research">南京国际文旅推广策划 · 功能饮料调研报告</div>
+        <div class="d" data-zh="本科期间累计完成 100+ 份策划方案与 PPT。" data-en="100+ decks and campaign plans built during undergrad.">本科期间累计完成 100+ 份策划方案与 PPT。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education" class="wrap">
+  <div class="sec-head">
+    <span class="sec-num">04</span>
+    <h2 data-zh="教育背景" data-en="Education">教育背景</h2>
+  </div>
+  <div class="grid2">
+    <div class="panel">
+      <h3 data-zh="学历" data-en="Degrees">学历</h3>
+      <div class="panel-item">
+        <div class="edu-school" data-zh="香港大学 · 商学院" data-en="The University of Hong Kong · HKU Business School">香港大学 · 商学院</div>
+        <div class="edu-detail" data-zh="市场营销硕士 · 2026.09 — 2027.06" data-en="MSc in Marketing · 2026.09 — 2027.06">市场营销硕士 · 2026.09 — 2027.06</div>
+      </div>
+      <div class="panel-item">
+        <div class="edu-school" data-zh="中央民族大学 · 新闻与传播学院" data-en="Minzu University of China · School of Journalism &amp; Communication">中央民族大学 · 新闻与传播学院</div>
+        <div class="edu-detail" data-zh="广告学学士 · 2022.09 — 2026.06" data-en="B.A. in Advertising · 2022.09 — 2026.06">广告学学士 · 2022.09 — 2026.06</div>
+        <span class="edu-badge" data-zh="GPA 4.17 · 专业前 10%" data-en="GPA 4.17 · Top 10% of major">GPA 4.17 · 专业前 10%</span>
+      </div>
+    </div>
+    <div class="panel">
+      <h3 data-zh="能力关键词" data-en="Capabilities">能力关键词</h3>
+      <div class="hero-meta" style="margin-top:0">
+        <span class="chip" data-zh="品牌 IP 策划" data-en="Brand IP planning">品牌 IP 策划</span>
+        <span class="chip" data-zh="内容传播" data-en="Content communication">内容传播</span>
+        <span class="chip" data-zh="达人 / KOL 营销" data-en="Creator / KOL marketing">达人 / KOL 营销</span>
+        <span class="chip" data-zh="整合营销" data-en="Integrated marketing">整合营销</span>
+        <span class="chip" data-zh="线下活动执行" data-en="Offline event execution">线下活动执行</span>
+        <span class="chip" data-zh="消费者洞察" data-en="Consumer insight">消费者洞察</span>
+        <span class="chip" data-zh="质性研究" data-en="Qualitative research">质性研究</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="wrap">
+  <div class="sec-head">
+    <span class="sec-num">05</span>
+    <h2 data-zh="关于我" data-en="About me">关于我</h2>
+  </div>
+  <div class="panel">
+    <p class="about-quote" data-zh="ENFP × 白羊座，但工作的时候是超级大 J 人。喜欢生活里极高的浓度——摄影、旅行、音乐、看剧看动漫；王者荣耀十年玩家，最近沉迷追竞。也因为拍照和拍片子，越来越确定自己对传播与内容的热爱。" data-en="ENFP and Aries — but a hardcore planner at work. I like life at full intensity: photography, travel, music, series and anime. A 10-year Honor of Kings player and a devoted esports fan. Shooting photos and films keeps confirming my love for communication and content.">ENFP × 白羊座，但工作的时候是超级大 J 人。喜欢生活里极高的浓度——摄影、旅行、音乐、看剧看动漫；王者荣耀十年玩家，最近沉迷追竞。也因为拍照和拍片子，越来越确定自己对传播与内容的热爱。</p>
+    <a class="link-btn" href="https://pan.baidu.com/s/1F5PDCJBS_8iFtKCh1p04MA?pwd=vhn6" target="_blank" rel="noopener">
+      <span data-zh="广告片 &amp; 纪录片作品集（百度网盘 · 提取码 vhn6）" data-en="Ad films &amp; documentaries (Baidu Drive · code: vhn6)">广告片 &amp; 纪录片作品集（百度网盘 · 提取码 vhn6）</span>
+      <span class="arrow">→</span>
+    </a>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="foot-title" data-zh="期待与更多品牌、更多真实的人，<br>一起把好想法变成好内容。" data-en="Looking forward to turning good ideas into good content —<br>with more brands, and more real people.">期待与更多品牌、更多真实的人，<br>一起把好想法变成好内容。</div>
+    <p class="foot-sub" data-zh="求职方向：品牌传播 / 市场营销 / 内容策划" data-en="Open to: brand communication · marketing · content planning">求职方向：品牌传播 / 市场营销 / 内容策划</p>
+    <div class="contact">
+      <a class="btn primary" href="mailto:sherrysu6100@163.com">sherrysu6100@163.com</a>
+      <span class="btn" data-zh="微信 · 15824976100" data-en="WeChat · 15824976100">微信 · 15824976100</span>
+      <span class="btn">(+86) 15824976100</span>
+      <span class="btn">(+852) 64348210</span>
+    </div>
+    <div class="copy">© 2026 苏莞婷 Sherry Su · Built with plain HTML/CSS</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var btn = document.getElementById('langBtn');
+  var els = Array.prototype.slice.call(document.querySelectorAll('[data-en]'));
+  var lang = 'zh';
+  try { lang = localStorage.getItem('site-lang') || 'zh'; } catch (e) {}
+  function apply(){
+    els.forEach(function(el){
+      var v = (lang === 'en') ? el.getAttribute('data-en') : el.getAttribute('data-zh');
+      if (v !== null) el.innerHTML = v;
+    });
+    document.documentElement.lang = (lang === 'en') ? 'en' : 'zh-CN';
+    document.title = (lang === 'en') ? 'Su Wanting · Brand & Content Marketing' : '苏莞婷 · 品牌与内容营销';
+    btn.textContent = (lang === 'en') ? '中文' : 'EN';
+  }
+  btn.addEventListener('click', function(){
+    lang = (lang === 'en') ? 'zh' : 'en';
+    try { localStorage.setItem('site-lang', lang); } catch (e) {}
+    apply();
+  });
+  apply();
+})();
+</script>
+
+</body>
+</html>
